@@ -1,4 +1,4 @@
-## 初步部署参考文章
+## 部署参考文章
 
 ### Secure Service Mesh Communication Across Kubernetes Clusters
 https://learn.hashicorp.com/tutorials/consul/kubernetes-mesh-gateways
