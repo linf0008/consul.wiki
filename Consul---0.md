@@ -16,7 +16,7 @@ Verify that you have access to the Consul Helm chart.
 
     helm search repo hashicorp/consul
 
-Finish configuring dc1 and the Consul agents. Below is a complete Consul datacenter configuration file, dc1-values.yaml
+Finish configuring dc1 and the Consul agents. Below is a complete Consul datacenter configuration file, helm-consul-dc1-values.yaml
 
 ```
 global:
