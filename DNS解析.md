@@ -13,6 +13,7 @@ https://www.consul.io/docs/k8s/dns
 http://www.huilog.com/?p=1420
 
 修改coredns配置文件
-kubectl edit configmap coredns --namespace kube-system
-kubectl edit deployment coredns --namespace kube-system
+
+    kubectl edit configmap coredns --namespace kube-system
+    kubectl edit deployment coredns --namespace kube-system
 
