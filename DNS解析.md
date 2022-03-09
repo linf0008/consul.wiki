@@ -19,5 +19,7 @@ http://www.huilog.com/?p=1420
 
 dns解析
 https://toutiao.io/posts/1mtngi/preview
+基于External-DNS的多集群Ingress DNS实践
+https://segmentfault.com/a/1190000019406545
 
 
