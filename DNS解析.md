@@ -17,3 +17,7 @@ http://www.huilog.com/?p=1420
     kubectl edit configmap coredns --namespace kube-system
     kubectl edit deployment coredns --namespace kube-system
 
+dns解析
+https://toutiao.io/posts/1mtngi/preview
+
+
