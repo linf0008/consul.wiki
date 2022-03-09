@@ -7,5 +7,12 @@ https://cloud.tencent.com/developer/article/1651030
 
     pip install python-consul
 
+https://www.consul.io/docs/k8s/dns
 
+通过coredns跨k8s集群解析DNS
 http://www.huilog.com/?p=1420
+
+修改coredns配置文件
+kubectl edit configmap coredns --namespace kube-system
+kubectl edit deployment coredns --namespace kube-system
+
